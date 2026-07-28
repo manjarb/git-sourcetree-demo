@@ -70,3 +70,15 @@
   .contact-button:hover {
     background-color: #1d4ed8;
   }
+
+  .contact-button:active {
+    background-color: #1d4ed8;
+  }
+
+  .contact-button:focus {
+    background-color: #1d4ed8;
+  }
+
+  .contact-button:disabled {
+    background-color: #1d4ed8;
+  }
